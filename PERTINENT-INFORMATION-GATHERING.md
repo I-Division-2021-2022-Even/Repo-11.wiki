@@ -16,4 +16,36 @@ This kind of display calls for a large amount of pins to power it out so a spec
 ### Source:
 https://user-images.githubusercontent.com/105161047/169881175-a8f6dc16-85b7-4ab7-8157-4d12c8365e4c.png
 
+## 2. Slapping Alarm Clock
+![image](https://user-images.githubusercontent.com/105161047/169884405-d7d46f0b-e2b2-441b-9170-76ef44630169.png)
+### **Components**
+1. Foam Sheet
+2. 3D Printer
+3. A Tarduino 2560 board
+4. Cables
+5. Large
+6. Short
+7. Servo
+8. RTC ds3231
+9. 10 leds
+10. Silicone | Silicone gun
+11. TM1637
+12. 4*4 keypad
+13. 1 Buzzer
+14. 2 Push-button
+15. Linear IR LED Sensor (it is the same thing, however it has 2 different names)
+16. 1 Mini Bread 
+17. Board
+18. Ice Cream Sticks
+19. small pen-spring
+
+### **Working**
+![image](https://user-images.githubusercontent.com/105161047/169885109-8ccd8967-a1cd-427e-98eb-a2391212c8e4.png)
+### **Source**
+ https://www.instructables.com/Slap-Alarm-Clock/
+
+
+
+
+
 
